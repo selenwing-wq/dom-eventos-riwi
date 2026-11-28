@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 15 - Gestor de tareas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>Gestor de tareas</h1>
+
+        <div class="formulario">
+            <input type="text" id="tarea" placeholder="Escribe una tarea">
+
+            <select id="prioridad">
+                <option value="Alta">Alta</option>
+                <option value="Media" selected>Media</option>
+                <option value="Baja">Baja</option>
+            </select>
+
+            <button id="btnAgregar">Agregar tarea</button>
+        </div>
+
+        <p id="mensaje"></p>
+
+        <h2>Mis tareas</h2>
+        <ul id="listaTareas"></ul>
+
+        <p class="contador">
+            Tareas pendientes: <span id="pendientes">0</span>
+        </p>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
