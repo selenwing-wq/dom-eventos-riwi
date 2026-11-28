@@ -1,0 +1,66 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #1e7a4f;
+    margin-bottom: 20px;
+}
+
+select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0 25px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.tarjeta {
+    padding: 30px;
+    border-radius: 10px;
+    background-color: #eeeeee;
+    transition: background-color 0.3s;
+}
+
+.tarjeta h2 {
+    margin-bottom: 10px;
+}
+
+.azul {
+    background-color: #87ceeb;
+}
+
+.verde {
+    background-color: #90ee90;
+}
+
+.amarillo {
+    background-color: #fff176;
+}
+
+.rosa {
+    background-color: #ffb6c1;
+}
