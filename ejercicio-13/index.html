@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 13 - Galería de imágenes</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>Galería de imágenes</h1>
+
+        <section class="galeria">
+            <img
+                id="imagenPrincipal"
+                src="https://picsum.photos/id/1015/600/400"
+                alt="Montañas"
+            >
+
+            <h2 id="tituloImagen">Montañas</h2>
+
+            <div class="miniaturas">
+                <img
+                    class="miniatura activa"
+                    src="https://picsum.photos/id/1015/150/100"
+                    data-imagen="https://picsum.photos/id/1015/600/400"
+                    data-titulo="Montañas"
+                    alt="Montañas"
+                >
+
+                <img
+                    class="miniatura"
+                    src="https://picsum.photos/id/1011/150/100"
+                    data-imagen="https://picsum.photos/id/1011/600/400"
+                    data-titulo="Lago"
+                    alt="Lago"
+                >
+
+                <img
+                    class="miniatura"
+                    src="https://picsum.photos/id/1018/150/100"
+                    data-imagen="https://picsum.photos/id/1018/600/400"
+                    data-titulo="Naturaleza"
+                    alt="Naturaleza"
+                >
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
